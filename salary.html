@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee salary calculation</title>
+</head>
+
+<body>
+    <script>
+        let basic = prompt("Enter the basic salary:");
+        let hra = (basic * 20) / 100;
+        let da = (basic * 10) / 100;
+        let gross = Number(basic) + Number(hra) + Number(da);
+
+        console.log("Basic Salary: " +  Number(basic));
+        console.log("HRA (20%): " +  Number(hra));
+        console.log("DA (10%): " + Number(da));
+        console.log("Gross Salary: " + Number(gross));
+    </script>
+</body>
+
+</html>
